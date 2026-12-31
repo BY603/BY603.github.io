@@ -1,0 +1,36 @@
+menu:
+  首页: / || fas fa-home
+  分类: /categories/ || fas fa-folder-open
+  标签: /tags/ || fas fa-tags
+  归档: /archives/ || fas fa-archive
+  关于: /about/ || fas fa-user
+disable_top_img: true
+index_post_content:
+  method: 3
+  length: 180
+math:
+  use: katex
+  per_page: false
+  katex:
+    copy_tex: true
+search:
+  use: local_search
+  placeholder: 搜索学习笔记
+darkmode:
+  enable: true
+  button: true
+aside:
+  enable: true
+  card_author:
+    enable: true
+    description: 学习计算机科学，记录每一次理解与实践。
+    button:
+      enable: false
+  card_announcement:
+    enable: false
+  card_recent_post:
+    enable: true
+  card_categories:
+    enable: true
+  card_tags:
+    enable: true
